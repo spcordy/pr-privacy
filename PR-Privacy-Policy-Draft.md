@@ -1,8 +1,8 @@
 # PR Privacy Policy
 
-**Effective date:** Dec. 1, 2026
-**Publisher:** Sean Cordy
-**Privacy contact:** spcordy@gmail.com
+**Effective date:** Dec. 1, 2026  
+**Publisher:** Sean Cordy  
+**Privacy contact:** spcordy@gmail.com  
 
 This policy applies to the PR Android app. It covers the data the app uses to log workouts, track progress, and provide optional gym features.
 
